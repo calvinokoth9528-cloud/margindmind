@@ -49,3 +49,6 @@ prisma/migrations/
 # TypeScript incremental builds
 tsconfig.tsbuildinfo
 *.tsbuildinfo
+
+.vercel
+.env*
